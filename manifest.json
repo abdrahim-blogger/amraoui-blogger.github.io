@@ -1,0 +1,21 @@
+{
+  "name": "Wedding Suit Reservation Manager",
+  "short_name": "Suit Manager",
+  "description": "A comprehensive application to manage wedding suit reservations. It allows for adding, viewing, updating, and deleting bookings with built-in conflict detection to prevent double-booking of the same suit size and type on the same date.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
