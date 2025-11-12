@@ -1,0 +1,5 @@
+{
+  "name": "Wedding Suit Reservation Manager",
+  "description": "A comprehensive application to manage wedding suit reservations. It allows for adding, viewing, updating, and deleting bookings with built-in conflict detection to prevent double-booking of the same suit size and type on the same date.",
+  "requestFramePermissions": []
+}
